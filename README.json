@@ -1952,7 +1952,7 @@
                         "open_issues": 53,
                         "owner": "radiantearth",
                         "repo": "stac-spec",
-                        "stars": 943,
+                        "stars": 944,
                         "topics": [
                           "earth-observation",
                           "earth-observation-catalogue",
@@ -2025,7 +2025,7 @@
                         "open_issues": 70,
                         "owner": "stac-utils",
                         "repo": "pystac",
-                        "stars": 470,
+                        "stars": 471,
                         "topics": []
                       },
                       "first_seen": "2026-08-29T00:02:06.782Z"
@@ -2067,7 +2067,7 @@
                         "open_issues": 60,
                         "owner": "gjoseph92",
                         "repo": "stackstac",
-                        "stars": 273,
+                        "stars": 274,
                         "topics": [
                           "cog",
                           "dask",
@@ -2343,7 +2343,7 @@
                         "language": "Python",
                         "license": "MIT",
                         "last_commit": "2026-11-25T06:36:57Z",
-                        "open_issues": 27,
+                        "open_issues": 31,
                         "owner": "stac-utils",
                         "repo": "stac-fastapi-elasticsearch-opensearch",
                         "stars": 84,
@@ -2423,8 +2423,8 @@
                         "id": 144780846,
                         "language": "Python",
                         "license": "Apache-2.0",
-                        "last_commit": "2026-11-28T12:02:10Z",
-                        "open_issues": 6,
+                        "last_commit": "2026-11-29T16:44:00Z",
+                        "open_issues": 7,
                         "owner": "StacLabs",
                         "repo": "stac-validator",
                         "stars": 63,
@@ -2536,8 +2536,8 @@
                         "id": 417848015,
                         "language": "Python",
                         "license": "MIT",
-                        "last_commit": "2026-11-28T15:23:56Z",
-                        "open_issues": 8,
+                        "last_commit": "2026-11-29T10:27:19Z",
+                        "open_issues": 7,
                         "owner": "stac-utils",
                         "repo": "stac-check",
                         "stars": 32,
@@ -2794,7 +2794,7 @@
                     "open_issues": 32,
                     "owner": "developmentseed",
                     "repo": "titiler",
-                    "stars": 1211,
+                    "stars": 1212,
                     "topics": [
                       "cog",
                       "cogeotiff",
@@ -3457,7 +3457,7 @@
                 "open_issues": 1,
                 "owner": "Orbio-Earth",
                 "repo": "Project-Eucalyptus",
-                "stars": 47,
+                "stars": 48,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:02:06.782Z"
@@ -3673,7 +3673,7 @@
                 "open_issues": 159,
                 "owner": "rasterio",
                 "repo": "rasterio",
-                "stars": 2598,
+                "stars": 2599,
                 "topics": [
                   "cli",
                   "cython",
@@ -3731,7 +3731,7 @@
                 "open_issues": 44,
                 "owner": "xarray-contrib",
                 "repo": "xarray-spatial",
-                "stars": 982,
+                "stars": 983,
                 "topics": [
                   "numba",
                   "python",
@@ -3755,7 +3755,7 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-25T19:25:45Z",
-                "open_issues": 80,
+                "open_issues": 81,
                 "owner": "vylor",
                 "repo": "rioxarray",
                 "stars": 634,
@@ -4660,7 +4660,7 @@
             "open_issues": 15,
             "owner": "nasa-gibs",
             "repo": "worldview",
-            "stars": 1976,
+            "stars": 1978,
             "topics": [
               "data-visualization",
               "earth-science",
@@ -4710,7 +4710,7 @@
             "open_issues": 11,
             "owner": "sentinel-hub",
             "repo": "custom-scripts",
-            "stars": 709,
+            "stars": 710,
             "topics": [
               "earth-observation",
               "remote-sensing",
@@ -4735,7 +4735,7 @@
             "open_issues": 92,
             "owner": "radiantearth",
             "repo": "stac-browser",
-            "stars": 437,
+            "stars": 438,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:06.782Z"
@@ -4831,11 +4831,11 @@
             "id": 21936951,
             "language": "Java",
             "license": "GPL-3.0",
-            "last_commit": "2026-11-27T20:29:09Z",
+            "last_commit": "2026-11-29T20:06:22Z",
             "open_issues": 19,
             "owner": "senbox-org",
             "repo": "snap-engine",
-            "stars": 217,
+            "stars": 218,
             "topics": [
               "data-processing",
               "data-visualization",
@@ -5684,7 +5684,7 @@
             "open_issues": 1,
             "owner": "opengeos",
             "repo": "segment-geospatial",
-            "stars": 4218,
+            "stars": 4222,
             "topics": [
               "artificial-intelligence",
               "deep-learning",
@@ -5715,7 +5715,7 @@
                 "open_issues": 0,
                 "owner": "satellite-image-deep-learning",
                 "repo": "techniques",
-                "stars": 10319,
+                "stars": 10321,
                 "topics": [
                   "convolutional-neural-networks",
                   "dataset",
@@ -5783,7 +5783,7 @@
                 "open_issues": 1,
                 "owner": "deepVector",
                 "repo": "geospatial-machine-learning",
-                "stars": 709,
+                "stars": 708,
                 "topics": [
                   "classification",
                   "computer-vision",
@@ -5959,7 +5959,7 @@
             "open_issues": 55,
             "owner": "gee-community",
             "repo": "geemap",
-            "stars": 4074,
+            "stars": 4076,
             "topics": [
               "colab",
               "data-science",
@@ -6001,7 +6001,7 @@
             "open_issues": 22,
             "owner": "google",
             "repo": "earthengine-api",
-            "stars": 3505,
+            "stars": 3506,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:06.782Z"
@@ -6022,7 +6022,7 @@
             "open_issues": 3,
             "owner": "giswqs",
             "repo": "earthengine-py-notebooks",
-            "stars": 1568,
+            "stars": 1569,
             "topics": [
               "earth-engine",
               "earthengine",
@@ -6818,7 +6818,7 @@
             "open_issues": 18,
             "owner": "opendatacube",
             "repo": "odc-stac",
-            "stars": 207,
+            "stars": 208,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:06.782Z"
@@ -7079,7 +7079,7 @@
             "open_issues": 60,
             "owner": "gjoseph92",
             "repo": "stackstac",
-            "stars": 273,
+            "stars": 274,
             "topics": [
               "cog",
               "dask",
@@ -7342,11 +7342,11 @@
             "id": 187247007,
             "language": "C",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-28T15:31:12Z",
-            "open_issues": 735,
+            "last_commit": "2026-11-28T22:34:50Z",
+            "open_issues": 740,
             "owner": "OSGeo",
             "repo": "grass",
-            "stars": 1197,
+            "stars": 1199,
             "topics": [
               "arrays",
               "data-science",
@@ -8445,7 +8445,7 @@
             "id": 166285655,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-11-28T15:59:09Z",
+            "last_commit": "2026-11-29T15:58:05Z",
             "open_issues": 34,
             "owner": "hobuinc",
             "repo": "usgs-lidar",
@@ -8664,7 +8664,7 @@
             "open_issues": 74,
             "owner": "insarlab",
             "repo": "MintPy",
-            "stars": 852,
+            "stars": 853,
             "topics": [
               "deformation",
               "earthquake",
@@ -8700,7 +8700,7 @@
             "open_issues": 256,
             "owner": "isce-framework",
             "repo": "isce2",
-            "stars": 681,
+            "stars": 682,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:06.782Z"
@@ -9176,10 +9176,10 @@
             "language": "Jupyter Notebook",
             "license": "MIT",
             "last_commit": "2025-09-18T05:12:40Z",
-            "open_issues": 223,
+            "open_issues": 224,
             "owner": "fchollet",
             "repo": "deep-learning-with-python-notebooks",
-            "stars": 20385,
+            "stars": 20384,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:06.782Z"
@@ -9200,7 +9200,7 @@
             "open_issues": 17,
             "owner": "mrgloom",
             "repo": "awesome-semantic-segmentation",
-            "stars": 10854,
+            "stars": 10852,
             "topics": [
               "benchmark",
               "deeplearning",
@@ -9254,7 +9254,7 @@
             "open_issues": 29,
             "owner": "amueller",
             "repo": "introduction_to_ml_with_python",
-            "stars": 8238,
+            "stars": 8237,
             "topics": []
           },
           "first_seen": "2026-08-29T00:02:06.782Z"
@@ -9271,11 +9271,11 @@
             "id": 13221727,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-26T16:22:38Z",
-            "open_issues": 1398,
+            "last_commit": "2026-11-29T09:59:45Z",
+            "open_issues": 1394,
             "owner": "pydata",
             "repo": "xarray",
-            "stars": 4243,
+            "stars": 4245,
             "topics": [
               "dask",
               "netcdf",
@@ -9554,10 +9554,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-18T20:03:15Z",
-            "open_issues": 28,
+            "open_issues": 31,
             "owner": "sacridini",
             "repo": "Awesome-Geospatial",
-            "stars": 5399,
+            "stars": 5400,
             "topics": [
               "awesome",
               "awesome-list",
@@ -9692,7 +9692,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T22:09:54.593Z",
+    "last_updated": "2026-11-29T22:11:06.192Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome tools, tutorials, code, projects, links, stuff about Earth Observation, Geospatial Satellite Imagery",
@@ -9704,7 +9704,7 @@
       "open_issues": 17,
       "owner": "acgeospatial",
       "repo": "awesome-earthobservation-code",
-      "stars": 1392,
+      "stars": 1393,
       "topics": [
         "awesome",
         "awesome-list",
